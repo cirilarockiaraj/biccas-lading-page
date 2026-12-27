@@ -1,0 +1,62 @@
+.features{
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.features .features-head{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.features .features-head > h2{
+    font-size: 50px;
+}
+
+.features .features-head > p{
+    color: #A6A6A6;
+}
+
+.features .features-head > button{
+    width: 162px;
+    height: 40px;
+    padding: 3px 10px;
+    border: none;
+    outline: none;
+    background-color: #54BD95;
+    border-radius: 70px;
+    color: #FFFFFF;
+}
+
+.features .features-body{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.features .features-body .card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.features .features-body .card > img{
+    width: 100%;
+}
+
+.features .features-body .card > p{
+    color: #A6A6A6;
+}
+
+@media screen and (max-width: 680px) {
+    .features .features-head{
+        flex-direction: column;
+    }
+
+    .features .features-body{
+        flex-direction: column;
+    }
+}

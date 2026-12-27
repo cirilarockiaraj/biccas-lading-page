@@ -1,0 +1,237 @@
+.footer{
+    padding: 40px;
+    background-color: #161C28;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.footer .footer-top{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer .footer-top .top-left{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer .footer-top .top-left > p{
+    color: #A6A6A6;
+}
+
+.footer .footer-top .top-left .quote{
+    font-size: 60px;
+}
+
+.footer .footer-top .top-left .img-section{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer .footer-top .top-right{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.footer .footer-top .top-right .inquery-form{
+    background-color: #222938;
+    padding: 30px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+.footer .footer-top .top-right .inquery-form form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer .footer-top .top-right .inquery-form form .field-set{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer .footer-top .top-right .inquery-form form input,
+.footer .footer-top .top-right .inquery-form form textarea{
+    width: 100%;
+    padding: 10px;
+    outline: none;
+    border-radius: 7px;
+    border: none;
+}
+
+.footer .footer-top .top-right .inquery-form .head {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer .footer-top .top-right .inquery-form .head img{
+    width: 70px;
+}
+
+.footer .footer-top .top-right .inquery-form .head > p{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer .footer-top .top-right .inquery-form form button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: #54BD95;
+    color: #FFFFFF;
+    border-radius: 7px;
+}
+
+.footer .footer-top .top-right .inquery-form form .field-set > p{
+    text-align: end;
+    color: #A6A6A6;
+    font-size: 13px;
+}
+
+.footer .footer-top .top-right .inquery-form form .field-set > p > a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #FFFFFF;
+}
+
+
+.footer-body{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.footer-body .body-left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 410px;
+}
+
+.footer-body .body-left h2{
+    color: #54BD95;
+    font-size: 30px;
+}
+
+.footer-body .body-left > p{
+    color: #A6A6A6;
+}
+
+.footer-body .body-left .email-box {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+}
+
+.footer-body .body-left .email-box input {
+    width: 100%;
+    padding: 13px 55px 13px 15px;
+    border: 1.5px solid #A6A6A6;
+    background: transparent;
+    outline: none;
+    border-radius: 25px;
+    color: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.footer-body .body-left .email-box button {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    background-color: #54BD95;
+    border: none;
+    outline: none;
+    color: #FFFFFF;
+    border-radius: 50%;
+    right: 7px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.footer-body .body-right{
+    display: flex;
+    width: 587px;
+    gap: 60px;
+    justify-content: center;
+}
+
+.footer-body .body-right div{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-body .body-right div > p{
+    font-weight: bold;
+}
+
+.footer-body .body-right div > ul{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    color: #A6A6A6;
+}
+
+.footer-foot{
+    display: flex;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 766px) {
+    .footer .footer-top{
+        flex-direction: column;
+    }
+
+    .footer .footer-top .top-left,
+    .footer .footer-top .top-right{
+        width: 100%;
+        align-items: center;
+    }
+
+    .footer .footer-top .top-right .inquery-form {
+        width: 100%;
+    }
+    
+    .footer .footer-body{
+        flex-direction: column;
+    }
+
+    .footer .footer-body .body-left,
+    .footer .footer-body .body-right{
+        width: 100%;
+    }
+
+    .footer-body .body-right {
+        gap: 10px;
+    }
+
+    .footer .footer-foot {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 355px) {
+    .footer-body .body-right {
+        flex-direction: column;
+    }
+}

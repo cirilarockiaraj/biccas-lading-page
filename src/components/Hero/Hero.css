@@ -1,0 +1,105 @@
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 70px 20px 10px 40px;
+}
+
+.hero .hero-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.hero .hero-left h2{
+    font-size: 60px;
+}
+
+.hero .hero-left img{
+    width: 80%;
+}
+
+.hero .hero-left .btns{
+    display: flex;
+    gap: 10px;
+}
+
+.hero .hero-left .btns button{
+    padding: 9px 20px;
+    cursor: pointer;
+}
+
+.hero .hero-left .btns .demoBtn{
+    background: none;
+    border: none;
+}
+
+.hero .hero-left .btns .tryBtn{
+    background-color: #54BD95;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+}
+
+.hero .hero-right img{
+    width: 700px;
+}
+
+.teams{
+    padding: 10px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    text-align: center;
+}
+
+.teams .logos{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 60px;
+    align-items: center;
+
+}
+
+@media screen and (max-width: 1080px) {
+
+    .hero .hero-left h2 {
+        font-size: 50px;
+    }
+    .hero .hero-right img {
+        width: 500px;
+    }
+}
+
+@media screen and (max-width: 996px) {
+    .hero .hero-left{
+        height: 65vh;
+    }
+
+    .hero .hero-right img {
+        width: 550px;
+    }
+}
+
+@media screen and (max-width: 875px) {
+    .hero .hero-right img {
+        width: 400px;
+    }
+}
+
+@media screen and (max-width: 710px) {
+    .hero{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .hero .hero-left{
+        height: 50vh;
+    }
+
+    .hero .hero-right img {
+        width: 100%;
+    }
+}

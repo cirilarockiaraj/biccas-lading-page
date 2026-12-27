@@ -1,0 +1,87 @@
+.rating{
+    background-color: #F9F8FE;
+    display: flex;
+    padding: 20px 40px;
+    gap: 40px;
+    justify-content: center;
+}
+
+.rating .rating-left{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 55%;
+}
+
+.rating .rating-right{
+    width: 45%;
+}
+
+.rating .rating-left h2{
+    font-size: 40px;
+}
+
+.rating .rating-left > p{
+    color: #A6A6A6;
+}
+
+.rating .rating-left .star-rating{
+    margin-top: 30px;
+    display: flex;
+    gap: 70px;
+    flex-wrap: wrap;
+}
+
+.rating .rating-left .star-rating > div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rating .rating-left .star-rating > div .stars i{
+    color: #FFC728;
+}
+
+.rating .rating-left .star-rating > div .brand-name {
+    color: #A6A6A6;
+    font-weight: bold;
+}
+
+
+.rating .rating-right{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 10px;
+}
+
+.rating .rating-right .info{
+    display: flex;
+    gap: 15px;
+}
+
+.rating .rating-right .info img{
+    background-color: #FFFFFF;
+    padding: 5px;
+    box-shadow: 0 4px 9px 0 #0000000D;
+}
+
+.rating .rating-right .info .info-contents{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media screen and (max-width: 680px) {
+    .rating {
+        flex-direction: column;
+    }
+
+    .rating .rating-left {
+        width: 100%;
+    }
+
+    .rating .rating-right {
+        width: 100%;
+    }
+}

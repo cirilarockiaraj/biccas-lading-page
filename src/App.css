@@ -1,0 +1,99 @@
+.app {
+    position: relative;
+    width: 100%;
+    overflow-x: clip;
+}
+
+.app .ball {
+    width: 634px;
+    height: 634px;
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(150px);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.app .ball1 {
+    background-color: #52BDAA;
+    top: -480px;
+    left: -417px;
+}
+
+.app .ball2 {
+    background-color: #FFD6D6;
+    top: -464px;
+    left: 40%;
+}
+
+.app .ball3 {
+    background-color: #FFFFFF;
+    top: 219px;
+    left: 25%;
+}
+
+.app .ball4 {
+    background-color: #54BE96;
+    top: 270px;
+    right: -450px;
+    left: auto;
+}
+
+.app .ball5 {
+    background-color: #54BE96;
+    top: 2578px;
+    right: -450px;
+    left: auto;
+}
+
+.app .ball6 {
+    background-color: #FFD6D6;
+    top: 2176px;
+    left: -494px;
+}
+
+@media (max-width: 768px) {
+    .app .ball {
+        width: 350px;
+        height: 350px;
+        filter: blur(100px);
+    }
+
+    .app .ball1 {
+        left: -200px;
+    }
+
+    .app .ball2 {
+        left: 45%;
+    }
+
+    .app .ball3 {
+        left: 20%;
+    }
+
+    .app .ball4,
+    .app .ball5 {
+        right: -200px;
+    }
+
+    .app .ball6 {
+        left: -200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .app .ball {
+        width: 250px;
+        height: 250px;
+        filter: blur(80px);
+    }
+
+    .app .ball2 {
+        left: 50%;
+    }
+
+    .app .ball4,
+    .app .ball5 {
+        right: -180px;
+    }
+}
